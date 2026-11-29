@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T05:26:00.709Z",
+ "updated": "2026-11-29T05:28:19.376Z",
  "restaurants": [
   {
    "n": "Himalaya Palace",
@@ -1921,8 +1921,8 @@
   {
    "n": "India Poort",
    "c": "Hilversum",
-   "a": "",
-   "w": "",
+   "a": "Gasthuisstraat 1",
+   "w": "https://www.indiapoort.nl/nl",
    "o": "node/4343219350",
    "y": 52.22161,
    "x": 5.16845
