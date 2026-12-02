@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T05:28:19.376Z",
+ "updated": "2026-12-02T06:31:18.346Z",
  "restaurants": [
   {
    "n": "Himalaya Palace",
@@ -572,7 +572,7 @@
    "n": "Namche Nepalese Indian",
    "c": "Amsterdam",
    "a": "Lange Leidsedwarsstraat 91-H",
-   "w": "",
+   "w": "https://www.namche.nl/",
    "o": "node/12920036048",
    "y": 52.36322,
    "x": 4.88581
@@ -598,8 +598,8 @@
   {
    "n": "Pind Punjabi",
    "c": "Amsterdam",
-   "a": "",
-   "w": "",
+   "a": "Van Woustraat 240",
+   "w": "https://pindpunjabi.nl/",
    "o": "node/9929424672",
    "y": 52.34952,
    "x": 4.90376
@@ -1161,15 +1161,6 @@
    "o": "node/2718100622",
    "y": 52.08092,
    "x": 4.31916
-  },
-  {
-   "n": "Himalayan",
-   "c": "Den Haag",
-   "a": "Gortstraat 16A",
-   "w": "",
-   "o": "node/2722490526",
-   "y": 52.07738,
-   "x": 4.31051
   },
   {
    "n": "Indian Bay Dreams",
@@ -2504,15 +2495,6 @@
    "x": 4.87427
   },
   {
-   "n": "Golden India",
-   "c": "Rhenen",
-   "a": "Frederik van de Paltshof 35",
-   "w": "https://goldenindia.nl/",
-   "o": "node/2783520831",
-   "y": 51.95803,
-   "x": 5.56578
-  },
-  {
    "n": "Golden House",
    "c": "Rijswijk",
    "a": "Waldhoornplein 2-5",
@@ -2651,7 +2633,7 @@
    "n": "Punjabi",
    "c": "Rotterdam",
    "a": "Stadhuisplein 36",
-   "w": "",
+   "w": "https://punjabifood.com/",
    "o": "node/2610251394",
    "y": 51.92206,
    "x": 4.47694
@@ -3128,7 +3110,7 @@
    "n": "Mr. Momo",
    "c": "Zaandam",
    "a": "Zuiddijk 9",
-   "w": "",
+   "w": "https://mrmomo.nl/en/",
    "o": "node/2896125512",
    "y": 52.43955,
    "x": 4.82673
