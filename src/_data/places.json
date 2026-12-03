@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T06:31:18.346Z",
+ "updated": "2026-12-03T06:50:27.605Z",
  "restaurants": [
   {
    "n": "Himalaya Palace",
@@ -864,15 +864,6 @@
    "o": "node/2835402491",
    "y": 53.32033,
    "x": 6.85752
-  },
-  {
-   "n": "Batavia",
-   "c": "Arnhem",
-   "a": "Willemsplein 31",
-   "w": "https://batavia-restaurant.nl/",
-   "o": "node/1473430749",
-   "y": 51.98304,
-   "x": 5.90437
   },
   {
    "n": "Dhamaka",
@@ -2705,7 +2696,7 @@
    "n": "Curry Corner",
    "c": "Schiedam",
    "a": "Lange Kerkstraat 27A",
-   "w": "",
+   "w": "https://currycorner.nl/",
    "o": "node/2789357780",
    "y": 51.91779,
    "x": 4.40103
