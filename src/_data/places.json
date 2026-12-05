@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T06:50:27.605Z",
+ "updated": "2026-12-05T05:25:55.833Z",
  "restaurants": [
   {
    "n": "Himalaya Palace",
@@ -1049,7 +1049,7 @@
    "n": "India Garden",
    "c": "Delft",
    "a": "Kerkstraat 15",
-   "w": "",
+   "w": "https://indiagardendelft.nl/",
    "o": "node/2599518221",
    "y": 52.01255,
    "x": 4.3607
@@ -1760,7 +1760,7 @@
    "n": "Taste of India",
    "c": "Haarlem",
    "a": "Gedempte Oude Gracht 53",
-   "w": "",
+   "w": "https://tasteofindia-haarlem.nl/",
    "o": "node/1186114350",
    "y": 52.38061,
    "x": 4.63274
