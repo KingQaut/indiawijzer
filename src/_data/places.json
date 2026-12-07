@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T05:27:03.259Z",
+ "updated": "2026-12-07T05:39:19.385Z",
  "restaurants": [
   {
    "n": "Himalaya Palace",
@@ -522,6 +522,15 @@
    "o": "node/4071739222",
    "y": 52.36585,
    "x": 4.89417
+  },
+  {
+   "n": "Mirchi",
+   "c": "Amsterdam",
+   "a": "Javastraat 86A",
+   "w": "https://mirchirestaurant.nl/",
+   "o": "node/2827542554",
+   "y": 52.36359,
+   "x": 4.93517
   },
   {
    "n": "Miri Mary",
@@ -1359,15 +1368,6 @@
    "o": "node/4844078125",
    "y": 52.33881,
    "x": 4.96293
-  },
-  {
-   "n": "Mirchi",
-   "c": "Diemen",
-   "a": "",
-   "w": "https://mirchirestaurant.nl/",
-   "o": "node/12697016384",
-   "y": 52.36359,
-   "x": 4.93517
   },
   {
    "n": "Sab di Hatti",
@@ -3959,6 +3959,15 @@
    "x": 5.95364
   },
   {
+   "n": "Yogaschool Balans",
+   "c": "Brakel",
+   "a": "Burgemeester Posweg 46a",
+   "w": "https://yogaschoolbalans.nl/",
+   "o": "node/14457522070",
+   "y": 51.81866,
+   "x": 5.09188
+  },
+  {
    "n": "Dharma-Lotus",
    "c": "Breda",
    "a": "Aardrijk 103",
@@ -4794,6 +4803,15 @@
    "o": "way/56429759",
    "y": 51.75799,
    "x": 5.7777
+  },
+  {
+   "n": "Yogaschool Balans",
+   "c": "Poederoijen",
+   "a": "Burgemeester Posweg 1",
+   "w": "https://yogaschoolbalans.nl/",
+   "o": "node/14457522069",
+   "y": 51.78566,
+   "x": 5.07956
   },
   {
    "n": "Geniet en Ontspan",
