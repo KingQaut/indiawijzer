@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T05:39:19.385Z",
+ "updated": "2026-12-09T18:00:51.681Z",
  "restaurants": [
   {
    "n": "Himalaya Palace",
@@ -283,11 +283,11 @@
   {
    "n": "Babal",
    "c": "Amsterdam",
-   "a": "",
-   "w": "",
-   "o": "node/14047420901",
-   "y": 52.36662,
-   "x": 4.89573
+   "a": "Halvemaansteeg 10-H",
+   "w": "https://www.babalamsterdam.nl/",
+   "o": "node/2725877877",
+   "y": 52.36664,
+   "x": 4.89571
   },
   {
    "n": "Balraj",
@@ -301,11 +301,11 @@
   {
    "n": "Bollywood Indian Restaurant",
    "c": "Amsterdam",
-   "a": "",
-   "w": "https://restaurantbollywood.nl/en/",
-   "o": "node/447815483",
-   "y": 52.36397,
-   "x": 4.8844
+   "a": "Lange Leidsedwarsstraat 108",
+   "w": "https://bollywoodfoodbar.nl/",
+   "o": "node/2730033410",
+   "y": 52.36393,
+   "x": 4.88451
   },
   {
    "n": "Bombay inn",
@@ -329,7 +329,7 @@
    "n": "Cuisine of India",
    "c": "Amsterdam",
    "a": "Binnen Bantammerstraat 9",
-   "w": "",
+   "w": "https://cuisineofindia.nl/",
    "o": "node/866385078",
    "y": 52.37387,
    "x": 4.90221
@@ -347,7 +347,7 @@
    "n": "Dilbar",
    "c": "Amsterdam",
    "a": "Rokin 18",
-   "w": "",
+   "w": "https://dilbar.nl/",
    "o": "node/4212657883",
    "y": 52.37192,
    "x": 4.89265
@@ -355,11 +355,11 @@
   {
    "n": "Dosa",
    "c": "Amsterdam",
-   "a": "",
-   "w": "https://www.dosaamsterdam.nl/",
-   "o": "node/2411531952",
-   "y": 52.36246,
-   "x": 4.87334
+   "a": "Overtoom 146",
+   "w": "https://dosa-restaurant.nl/",
+   "o": "node/535083463",
+   "y": 52.36244,
+   "x": 4.87339
   },
   {
    "n": "Dot In",
@@ -369,6 +369,15 @@
    "o": "node/4016646489",
    "y": 52.38488,
    "x": 4.89436
+  },
+  {
+   "n": "Flavours of India",
+   "c": "Amsterdam",
+   "a": "Pieter Calandlaan 71",
+   "w": "https://www.flavoursofindiaadam.nl/",
+   "o": "node/2795375867",
+   "y": 52.35612,
+   "x": 4.82953
   },
   {
    "n": "Gandhi",
@@ -707,7 +716,7 @@
    "n": "Shahjahan",
    "c": "Amsterdam",
    "a": "Eerste Anjeliersdwarsstraat 18-H",
-   "w": "",
+   "w": "https://shah-jahan.nl/",
    "o": "node/2720877649",
    "y": 52.37797,
    "x": 4.88343
@@ -823,8 +832,8 @@
   {
    "n": "Tulsi",
    "c": "Amsterdam",
-   "a": "",
-   "w": "",
+   "a": "Nieuwezijds Voorburgwal 34",
+   "w": "https://tulsi-restaurant.nl/centrum/",
    "o": "node/12077123322",
    "y": 52.37689,
    "x": 4.89425
@@ -927,15 +936,6 @@
    "o": "node/2740308457",
    "y": 52.21043,
    "x": 5.29215
-  },
-  {
-   "n": "Flavours of India",
-   "c": "Badhoevedorp",
-   "a": "",
-   "w": "",
-   "o": "node/4934368328",
-   "y": 52.35611,
-   "x": 4.82952
   },
   {
    "n": "Mac's Food Place",
@@ -1139,7 +1139,7 @@
    "n": "Clay & Spice by Taj",
    "c": "Den Haag",
    "a": "Denneweg 5",
-   "w": "",
+   "w": "https://claynspice.nl/",
    "o": "node/3750256482",
    "y": 52.08447,
    "x": 4.31338
@@ -2551,8 +2551,8 @@
   {
    "n": "55 Bombay Street",
    "c": "Rotterdam",
-   "a": "",
-   "w": "",
+   "a": "Dominee Jan Scharpstraat 298",
+   "w": "https://www.55bombaystreet.nl/",
    "o": "node/3109707827",
    "y": 51.92017,
    "x": 4.48743
@@ -2606,7 +2606,7 @@
    "n": "Namaste",
    "c": "Rotterdam",
    "a": "Oudedijk 154",
-   "w": "",
+   "w": "https://www.namaste-nepali.nl/",
    "o": "node/1743158248",
    "y": 51.92721,
    "x": 4.5096
@@ -2659,8 +2659,8 @@
   {
    "n": "What's up India",
    "c": "Rotterdam",
-   "a": "",
-   "w": "",
+   "a": "Eendrachtsweg 27 B-BE",
+   "w": "https://whatsupindia.nl/",
    "o": "node/6786835987",
    "y": 51.91539,
    "x": 4.47498
@@ -2853,6 +2853,15 @@
    "o": "node/2722191684",
    "y": 52.09437,
    "x": 5.08493
+  },
+  {
+   "n": "Desi & Dutch",
+   "c": "Utrecht",
+   "a": "Weerdsingel W.Z. 8",
+   "w": "https://desi-dutch.nl/",
+   "o": "node/2634058037",
+   "y": 52.09575,
+   "x": 5.10966
   },
   {
    "n": "G's Kitchen",
