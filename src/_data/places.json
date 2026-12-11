@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:49:57.004Z",
+ "updated": "2026-12-11T21:03:25.120Z",
  "restaurants": [
   {
    "n": "Himalaya Palace",
@@ -2880,15 +2880,6 @@
    "o": "node/2705700197",
    "y": 52.10031,
    "x": 5.11916
-  },
-  {
-   "n": "Krishna Vilas",
-   "c": "Utrecht",
-   "a": "Kaatstraat 1",
-   "w": "https://krishnavilas.com/utrecht-reservation-best-south-indian-restaurant-in-netherlands/",
-   "o": "node/5003438792",
-   "y": 52.09821,
-   "x": 5.11241
   },
   {
    "n": "Namaskar",
