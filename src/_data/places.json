@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:46:37.159Z",
+ "updated": "2026-12-14T21:06:40.022Z",
  "restaurants": [
   {
    "n": "Himalaya Palace",
@@ -2819,15 +2819,6 @@
    "x": 5.11317
   },
   {
-   "n": "Annavilaas",
-   "c": "Utrecht",
-   "a": "",
-   "w": "",
-   "o": "node/12845162818",
-   "y": 52.09309,
-   "x": 5.11271
-  },
-  {
    "n": "Atithi",
    "c": "Utrecht",
    "a": "Van Sijpesteijnkade 27",
@@ -5145,6 +5136,15 @@
    "o": "node/5654459194",
    "y": 52.30936,
    "x": 5.04103
+  },
+  {
+   "n": "Yoga by Carola",
+   "c": "Woerden",
+   "a": "Leidekkersweg 2",
+   "w": "https://yogabycarola.nl/",
+   "o": "node/2825854470",
+   "y": 52.08319,
+   "x": 4.86667
   },
   {
    "n": "Yoga&More",
