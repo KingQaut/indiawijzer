@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T21:06:40.022Z",
+ "updated": "2026-12-16T00:31:51.369Z",
  "restaurants": [
   {
    "n": "Himalaya Palace",
@@ -2623,15 +2623,6 @@
   {
    "n": "Punjabi",
    "c": "Rotterdam",
-   "a": "Stadhuisplein 36",
-   "w": "https://punjabifood.com/",
-   "o": "node/2610251394",
-   "y": 51.92206,
-   "x": 4.47694
-  },
-  {
-   "n": "Punjabi",
-   "c": "Rotterdam",
    "a": "Watermanweg 349",
    "w": "",
    "o": "node/2785269861",
@@ -2646,6 +2637,24 @@
    "o": "node/14196590449",
    "y": 51.92011,
    "x": 4.48755
+  },
+  {
+   "n": "Punjabi Streetfood",
+   "c": "Rotterdam",
+   "a": "Stadhuisplein 36",
+   "w": "https://punjabifood.com/",
+   "o": "node/2610251394",
+   "y": 51.92206,
+   "x": 4.47694
+  },
+  {
+   "n": "Sweets & Spices",
+   "c": "Rotterdam",
+   "a": "Hillelaan 28",
+   "w": "https://bestellen.sweetsandspices.nl/",
+   "o": "node/2790973087",
+   "y": 51.90353,
+   "x": 4.49732
   },
   {
    "n": "Urban Tapri",
