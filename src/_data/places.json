@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:32:03.382Z",
+ "updated": "2026-12-17T11:05:57.104Z",
  "restaurants": [
   {
    "n": "Himalaya Palace",
@@ -702,6 +702,15 @@
    "o": "node/12437544847",
    "y": 52.36364,
    "x": 4.93197
+  },
+  {
+   "n": "Samrat Indian Restaurant",
+   "c": "Amsterdam",
+   "a": "Bethaniëndwarsstraat 17-H",
+   "w": "https://samratrestaurant.nl/",
+   "o": "node/2724826782",
+   "y": 52.37135,
+   "x": 4.89794
   },
   {
    "n": "Saravanaa Bhavan",
