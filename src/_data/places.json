@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:39:56.668Z",
+ "updated": "2026-12-19T10:11:23.258Z",
  "restaurants": [
   {
    "n": "Himalaya Palace",
@@ -27,6 +27,15 @@
    "o": "node/2777032022",
    "y": 52.28515,
    "x": 4.80004
+  },
+  {
+   "n": "Holi Indian Restaurant Almere",
+   "c": "Almere",
+   "a": "Havenzicht 12",
+   "w": "https://holialmere.nl/",
+   "o": "node/2840675446",
+   "y": 52.33439,
+   "x": 5.22012
   },
   {
    "n": "Indian Fusion",
@@ -261,6 +270,15 @@
    "o": "node/497194300",
    "y": 52.36223,
    "x": 4.87592
+  },
+  {
+   "n": "Annapurna Kitchen Indian Restaurant",
+   "c": "Amsterdam",
+   "a": "Overtoom 548-H",
+   "w": "https://annapurnakitchen.nl/",
+   "o": "node/2810050547",
+   "y": 52.35841,
+   "x": 4.85731
   },
   {
    "n": "Ashoka",
@@ -2655,6 +2673,15 @@
    "o": "node/2610251394",
    "y": 51.92206,
    "x": 4.47694
+  },
+  {
+   "n": "Roti & Spice",
+   "c": "Rotterdam",
+   "a": "Noordplein 167",
+   "w": "https://www.rotienspices.nl/",
+   "o": "node/2814027684",
+   "y": 51.93041,
+   "x": 4.48356
   },
   {
    "n": "Sweets & Spices",
