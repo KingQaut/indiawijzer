@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T11:59:14.454Z",
+ "updated": "2026-12-23T11:35:24.507Z",
  "restaurants": [
   {
    "n": "Himalaya Palace",
@@ -4506,6 +4506,15 @@
    "o": "node/12792309621",
    "y": 51.815,
    "x": 5.89
+  },
+  {
+   "n": "Ranja met een rietje",
+   "c": "Helmond",
+   "a": "Mierloseweg 59A",
+   "w": "",
+   "o": "node/2901982993",
+   "y": 51.47653,
+   "x": 5.6427
   },
   {
    "n": "Fred Health Studio",
