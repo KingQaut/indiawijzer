@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:35:24.507Z",
+ "updated": "2026-12-25T11:36:41.569Z",
  "restaurants": [
   {
    "n": "Himalaya Palace",
@@ -441,15 +441,6 @@
    "o": "node/2818782230",
    "y": 52.32588,
    "x": 4.87924
-  },
-  {
-   "n": "India Roti Room",
-   "c": "Amsterdam",
-   "a": "",
-   "w": "",
-   "o": "node/2366138154",
-   "y": 52.35621,
-   "x": 4.90964
   },
   {
    "n": "Indian Express",
@@ -1737,6 +1728,15 @@
    "o": "node/12150152250",
    "y": 52.378,
    "x": 4.63629
+  },
+  {
+   "n": "India Roti Room",
+   "c": "Haarlem",
+   "a": "",
+   "w": "https://www.indiarotiroom.com/",
+   "o": "node/7843190823",
+   "y": 52.40266,
+   "x": 4.64683
   },
   {
    "n": "Indian Corner",
@@ -4551,6 +4551,15 @@
    "o": "node/2879120179",
    "y": 52.21635,
    "x": 5.17157
+  },
+  {
+   "n": "Yogamonk",
+   "c": "Hilversum",
+   "a": "Faisantenstraat 1",
+   "w": "https://www.yogamonk.nl/",
+   "o": "node/2878785275",
+   "y": 52.22175,
+   "x": 5.18371
   },
   {
    "n": "Atlas Gezondheid",
