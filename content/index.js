@@ -537,6 +537,7 @@ export const sections = [
           { u: "https://www.nederlandwereldwijd.nl/reisadvies/india", t: { nl: "Reisadvies India", en: "Dutch travel advice for India" }, d: { nl: "Actueel reisadvies van Buitenlandse Zaken (Nederlands).", en: "Current advice from the Dutch foreign ministry (in Dutch)." } },
           { u: "https://www.nederlandwereldwijd.nl/landen/india", t: { nl: "Nederland Wereldwijd – India", en: "Netherlands Worldwide – India (Dutch)" }, d: { nl: "Ambassade in New Delhi, consulaten, paspoort aanvragen in India.", en: "Embassy in New Delhi, consulates, applying for a Dutch passport in India." } },
           { u: "https://www.incredibleindia.gov.in/", t: "Incredible India", d: { nl: "Officiële toeristische website van India.", en: "India's official tourism website." } },
+          { u: "https://www.northeasttourspackages.in/pap-for-foreigners", t: { nl: "Protected Area Permit (PAP) voor buitenlanders", en: "Protected Area Permit (PAP) for foreigners" }, d: { nl: "Uitleg over de vergunning voor beschermde gebieden in Noordoost-India, van een reisorganisatie.", en: "Explanation of the permit for protected areas in Northeast India, from a tour operator." } },
         ],
       },
       {
