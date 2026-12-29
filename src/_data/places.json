@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:18:46.585Z",
+ "updated": "2026-12-29T12:41:37.084Z",
  "restaurants": [
   {
    "n": "Himalaya Palace",
@@ -4551,15 +4551,6 @@
    "o": "node/2879120179",
    "y": 52.21635,
    "x": 5.17157
-  },
-  {
-   "n": "Yogamonk",
-   "c": "Hilversum",
-   "a": "Faisantenstraat 1",
-   "w": "https://www.yogamonk.nl/",
-   "o": "node/2878785275",
-   "y": 52.22175,
-   "x": 5.18371
   },
   {
    "n": "Atlas Gezondheid",
