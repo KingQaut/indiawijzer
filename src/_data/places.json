@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:41:37.084Z",
+ "updated": "2026-12-30T11:56:59.162Z",
  "restaurants": [
   {
    "n": "Himalaya Palace",
@@ -4535,6 +4535,15 @@
    "x": 5.16655
   },
   {
+   "n": "Floor Real estate",
+   "c": "Hilversum",
+   "a": "Neuweg 134",
+   "w": "https://www.floorrealestate.nl/",
+   "o": "node/2879120179",
+   "y": 52.21635,
+   "x": 5.17157
+  },
+  {
    "n": "HoliBody",
    "c": "Hilversum",
    "a": "Gijsbrecht van Amstelstraat 244A",
@@ -4542,15 +4551,6 @@
    "o": "node/4898293281",
    "y": 52.21538,
    "x": 5.16493
-  },
-  {
-   "n": "Yoga Me",
-   "c": "Hilversum",
-   "a": "Neuweg 134",
-   "w": "https://yoga-me.nl/",
-   "o": "node/2879120179",
-   "y": 52.21635,
-   "x": 5.17157
   },
   {
    "n": "Atlas Gezondheid",
