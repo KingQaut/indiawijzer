@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:25:35.212Z",
+ "updated": "2027-01-01T12:53:58.196Z",
  "restaurants": [
   {
    "n": "Himalaya Palace",
@@ -4650,15 +4650,6 @@
    "o": "node/2711565726",
    "y": 52.08608,
    "x": 4.39907
-  },
-  {
-   "n": "Ekam Yoga",
-   "c": "Leidschendam",
-   "a": "Prins Hendriklaan 53",
-   "w": "https://www.ekamyoga.nl/",
-   "o": "node/2712888404",
-   "y": 52.08994,
-   "x": 4.39646
   },
   {
    "n": "Yoga Center Karuna",
